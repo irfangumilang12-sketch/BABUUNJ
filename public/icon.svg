@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="unjGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#064E3B" />
+      <stop offset="100%" stop-color="#047857" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#unjGrad)" />
+  <circle cx="256" cy="212" r="108" fill="#FACC15" />
+  <path d="M214 176h46c26 0 42 13 42 33 0 13-7 23-19 28 15 5 24 16 24 32 0 23-18 37-46 37h-47V176zm43 52c13 0 21-6 21-15s-8-15-21-15h-17v30h17zm3 54c15 0 23-6 23-17 0-10-8-17-23-17h-20v34h20z" fill="#064E3B" />
+  <text x="256" y="395" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-weight="800" font-size="68" letter-spacing="4" fill="#FFFFFF">BABUNJ</text>
+</svg>

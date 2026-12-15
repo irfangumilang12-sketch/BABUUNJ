@@ -1,0 +1,6 @@
+{
+  "name": "BABUNJ",
+  "description": "Aplikasi web mobile-first jasa suruh mahasiswa Universitas Negeri Jakarta (Titip Beli, Joki Tugas, Bantu Kost).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
